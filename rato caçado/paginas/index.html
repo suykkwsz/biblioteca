@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo das palavras</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../script/script.js"></script>
+</head>
+<body>
+    <div class="caixa"> 
+        <div id="dicas">
+            <h1>Jogo da Palavra: roblox</h1>
+            <h2>Dicas:</h2>
+            <div id="dicas"></div>
+            
+        </div>
+
+        <button onclick="Comecar()">Começar Jogo</button>
+
+    </div>
+
+    <script>
+
+        const palavra = ["adopt me", "jujutsu shenanigans", "murder mistery 2", "blox fruits", "SEWH"]
+        const dicas = ["animal", "jujutsu", "assassino", "one piece", "desastres"]
+        
+        function Comecar(){
+            tentativa = 1
+            var palavra = prompt("digite a palavra: ")
+            while(x<=3){
+                if(palavra==palavra[0]){
+                    alert("Você acertou!")
+                    break;
+                }else{
+                    alert("Você errou!")
+                    tentativa++
+                }
+            }
+        }
+
+        /*
+        for (x = 0; x < dicas.length; x++){
+            document.getElementById("dicas").innerHTML += 
+                "<div>" + dicas[x] + "</div>"
+        }
+
+        function responder() {
+            var resposta = prompt("Dica: Um jogo de cuidar de animais \n Digite o nome do jogo (minúsculo):");
+
+            if (resposta == palavras[0]) {
+                alert("A resposta está correta!")
+            } else {
+                alert("A resposta está errada!")
+            }
+        }
+  
+        */
+    </script>
+
+</body>
+</html>
